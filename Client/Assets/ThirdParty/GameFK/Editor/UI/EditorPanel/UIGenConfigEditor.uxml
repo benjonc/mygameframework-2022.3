@@ -1,0 +1,36 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
+    <Style src="project://database/Assets/ThirdParty/GameFK/Editor/UI/EditorPanel/UIGenConfigEditor.uss?fileID=7433441132597879392&amp;guid=665b009be850c704aa6c28e7555c4dc1&amp;type=3#UIGenConfigEditor" />
+    <ui:VisualElement name="full" style="flex-grow: 1;">
+        <ui:VisualElement name="top" style="flex-grow: 1; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; height: 50px; min-width: 0; min-height: 0; border-left-color: rgba(255, 255, 255, 0); border-right-color: rgba(255, 255, 255, 0); border-top-color: rgba(255, 255, 255, 0); border-bottom-color: rgba(255, 255, 255, 0);">
+            <ui:Label tabindex="-1" text="UIGenConfigEditor" parse-escape-sequences="true" display-tooltip-when-elided="true" name="title" style="-unity-text-align: middle-left; margin-top: 5px; margin-right: 5px; margin-bottom: 5px; margin-left: 5px; font-size: 16px; -unity-font-style: bold; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-left-color: rgba(255, 255, 255, 0); border-right-color: rgba(255, 255, 255, 0); border-top-color: rgba(255, 255, 255, 0); border-bottom-color: rgba(255, 255, 255, 0); -unity-background-image-tint-color: rgb(0, 0, 0);" />
+        </ui:VisualElement>
+        <ui:VisualElement name="mid" style="flex-grow: 1; height: 471px;">
+            <ui:VisualElement name="itemev1" style="flex-grow: 0; flex-direction: row; align-self: auto; min-width: 0; min-height: 0; height: 40px; flex-shrink: 1; margin-top: 1px; margin-right: 1px; margin-bottom: 1px; margin-left: 1px;">
+                <ui:TextField picking-mode="Ignore" label="WindowPath" value="UI_PrefabName" name="uiclasstext" class="TextField" style="height: 20px; -unity-font-style: normal; -unity-font: url(&quot;project://database/Assets/ThirdParty/GameFK/Editor/UI/UnityDefaultRuntimeTheme.tss?fileID=2230732570650464555&amp;guid=ff19f3eef1c079042809bd9d64e2bc3e&amp;type=3#NotInter-Regular&quot;); justify-content: center; align-self: center; flex-grow: 1; font-size: 8px; margin-top: 5px; margin-right: 5px; margin-bottom: 5px; margin-left: 5px;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="itemev2" style="flex-grow: 0; flex-direction: row; align-self: auto; min-width: 0; min-height: 0; height: 40px; flex-shrink: 1;">
+                <ui:TextField picking-mode="Ignore" label="NameSp" value="Game.UI" name="uiclasstext" class="TextField" style="height: 20px; -unity-font-style: normal; -unity-font: url(&quot;project://database/Assets/ThirdParty/GameFK/Editor/UI/UnityDefaultRuntimeTheme.tss?fileID=2230732570650464555&amp;guid=ff19f3eef1c079042809bd9d64e2bc3e&amp;type=3#NotInter-Regular&quot;); justify-content: center; align-self: center; flex-grow: 1; font-size: 8px; margin-top: 5px; margin-right: 5px; margin-bottom: 5px; margin-left: 5px;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="itemev3" style="flex-grow: 0; flex-direction: row; align-self: auto; min-width: 0; min-height: 0; height: 40px; flex-shrink: 1;">
+                <ui:TextField picking-mode="Ignore" label="WindowName" value="请输入UI面板名" name="uiclasstext" class="TextField" style="height: 20px; -unity-font-style: normal; -unity-font: url(&quot;project://database/Assets/ThirdParty/GameFK/Editor/UI/UnityDefaultRuntimeTheme.tss?fileID=2230732570650464555&amp;guid=ff19f3eef1c079042809bd9d64e2bc3e&amp;type=3#NotInter-Regular&quot;); justify-content: center; align-self: center; flex-grow: 1; font-size: 8px; margin-top: 5px; margin-right: 5px; margin-bottom: 5px; margin-left: 5px;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="itemev4" style="flex-grow: 0; flex-direction: row; align-self: auto; min-width: 0; min-height: 0; height: 40px; flex-shrink: 1;">
+                <ui:TextField picking-mode="Ignore" label="Author" value="作者" name="uiclasstext" class="TextField" style="height: 20px; -unity-font-style: normal; -unity-font: url(&quot;project://database/Assets/ThirdParty/GameFK/Editor/UI/UnityDefaultRuntimeTheme.tss?fileID=2230732570650464555&amp;guid=ff19f3eef1c079042809bd9d64e2bc3e&amp;type=3#NotInter-Regular&quot;); justify-content: center; align-self: center; flex-grow: 1; font-size: 8px; margin-top: 5px; margin-right: 5px; margin-bottom: 5px; margin-left: 5px;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="itemev5" style="flex-grow: 0; flex-direction: row; align-self: auto; min-width: 0; min-height: 0; height: 40px; flex-shrink: 1; margin-top: 1px; margin-right: 1px; margin-bottom: 1px; margin-left: 1px;">
+                <ui:EnumField label="CacheTime" type="MyGameFK.UI.CacheTime, GameFK" name="classenum" style="overflow: visible;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="itemev6" style="flex-grow: 0; flex-direction: row; align-self: auto; min-width: 0; min-height: 0; height: 40px; flex-shrink: 1; margin-top: 1px; margin-right: 1px; margin-bottom: 1px; margin-left: 1px;">
+                <ui:EnumField label="WindowLayer" type="MyGameFK.UI.WindowLayer, GameFK" name="classenum" style="overflow: visible;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="itemev7" style="flex-grow: 0; flex-direction: row; align-self: auto; min-width: 0; min-height: 0; height: 40px; flex-shrink: 1;">
+                <ui:TextField picking-mode="Ignore" label="代码生成路径" name="uiclasstext" class="TextField" style="height: 20px; -unity-font-style: normal; -unity-font: url(&quot;project://database/Assets/ThirdParty/GameFK/Editor/UI/UnityDefaultRuntimeTheme.tss?fileID=2230732570650464555&amp;guid=ff19f3eef1c079042809bd9d64e2bc3e&amp;type=3#NotInter-Regular&quot;); justify-content: center; align-self: center; flex-grow: 1; font-size: 8px; margin-top: 5px; margin-right: 5px; margin-bottom: 5px; margin-left: 5px;" />
+                <ui:Button text="选择" parse-escape-sequences="true" display-tooltip-when-elided="true" name="scriptbtn" style="height: 20px; justify-content: flex-start; align-items: flex-start; max-height: 20px; align-self: center; width: 100px; max-width: 100px;" />
+            </ui:VisualElement>
+            <ui:VisualElement name="itemev8" style="flex-grow: 0; flex-direction: row; align-self: center; min-width: 0; min-height: 0; height: 40px; flex-shrink: 1; align-items: auto; justify-content: flex-start;">
+                <ui:Button text="生成" parse-escape-sequences="true" display-tooltip-when-elided="true" name="createbtn" style="align-self: center; align-items: auto; justify-content: flex-start; width: 100px; height: 20px; max-height: 20px; flex-wrap: nowrap; flex-direction: column;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="down" style="flex-grow: 1;" />
+    </ui:VisualElement>
+</ui:UXML>

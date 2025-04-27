@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71b02dfa7aa9d4545b3417a18477fbee, type: 3}
+  m_Name: BuildinFileManifest
+  m_EditorClassIdentifier: 
+  BuildinFiles:
+  - PackageName: DefaultPackage
+    FileName: defaultpackage_assets_gameres_atlas.bundle
+    FileCRC32: 3771cbaa
+  - PackageName: DefaultPackage
+    FileName: defaultpackage_assets_gameres_configs_uicfg.bundle
+    FileCRC32: 22b8092f
+  - PackageName: DefaultPackage
+    FileName: defaultpackage_assets_gameres_scenes.bundle
+    FileCRC32: 44485b6b
+  - PackageName: DefaultPackage
+    FileName: defaultpackage_assets_gameres_ui_prefabs.bundle
+    FileCRC32: 198f8ee9
+  - PackageName: DefaultPackage
+    FileName: defaultpackage_share_assets_gameres_font.bundle
+    FileCRC32: 0abc9691
+  - PackageName: DefaultPackage
+    FileName: defaultpackage_share_assets_thirdparty_textmesh_pro_fonts.bundle
+    FileCRC32: b22e92f2
+  - PackageName: DefaultPackage
+    FileName: defaultpackage_share_assets_thirdparty_textmesh_pro_resources_fonts_&_materials.bundle
+    FileCRC32: 631a634a
+  - PackageName: DefaultPackage
+    FileName: defaultpackage_share_assets__arts_animation.bundle
+    FileCRC32: f856cd76
+  - PackageName: DefaultPackage
+    FileName: defaultpackage_share_assets__arts_ui_common.bundle
+    FileCRC32: 0a3151e3
+  - PackageName: DefaultPackage
+    FileName: defaultpackage_share_assets__arts_ui_pomodoro.bundle
+    FileCRC32: 4e38536e
+  - PackageName: DefaultPackage
+    FileName: defaultpackage_share_assets___test.bundle
+    FileCRC32: 97653f39
+  - PackageName: DefaultPackage
+    FileName: defaultpackage_share_packages_com_unity_textmeshpro_editor_resources_gizmos.bundle
+    FileCRC32: 0eff0d5d
+  - PackageName: DefaultPackage
+    FileName: defaultpackage_unityshaders.bundle
+    FileCRC32: dbc19686

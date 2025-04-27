@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Pet
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Pet
+    uniqueID: 1026795757
+    locked: 0
+  - name: Base
+    uniqueID: 1029038313
+    locked: 0
+  - name: Window
+    uniqueID: 441596091
+    locked: 0
+  - name: Child
+    uniqueID: 1687125347
+    locked: 0
+  - name: Pop
+    uniqueID: 1013560839
+    locked: 0
+  - name: Guide
+    uniqueID: 579569057
+    locked: 0

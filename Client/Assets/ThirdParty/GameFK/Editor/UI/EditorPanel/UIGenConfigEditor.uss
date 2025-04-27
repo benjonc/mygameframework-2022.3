@@ -1,0 +1,56 @@
+#uiclasstext {
+}
+
+#uiclasstext > Label {
+    -unity-text-align: middle-right;
+    min-width: 0;
+    min-height: 0;
+    width: 60px;
+}
+
+#uiclasstext > TextInput {
+    margin-top: 1px;
+    margin-right: 1px;
+    margin-bottom: 1px;
+    margin-left: 1px;
+}
+
+#uiclasstext > TextElement {
+}
+
+#classenum {
+}
+
+#classenum > Label {
+    -unity-text-align: middle-right;
+    min-width: 0;
+    min-height: 0;
+    font-size: 8px;
+    margin-top: 5px;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    margin-left: 5px;
+    width: 60px;
+}
+
+#classenum > VisualElement {
+    min-width: 0;
+    min-height: 0;
+    flex-grow: 1;
+    width: 100px;
+    height: 22px;
+    -unity-text-align: middle-left;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    flex-shrink: 0;
+    margin-top: 5px;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    margin-left: 5px;
+}
+
+#classenum > VisualElement > TextElement {
+    -unity-text-align: middle-center;
+}

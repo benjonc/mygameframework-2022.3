@@ -1,0 +1,16 @@
+﻿D:/WorkSpace/GitSpace/ZhiXingYao_New/Client/Assets/GameRes/Tables/config_tbglobalconfig.json,45A4B3A63ABA44A689F66F3B4799FC1F,64,1745073549415
+D:/WorkSpace/GitSpace/ZhiXingYao_New/Client/Assets/GameRes/Tables/item_tbitem.json,3B316F739F962741BAED6EA2D14C567,18018,1745672963583
+D:/WorkSpace/GitSpace/ZhiXingYao_New/Client/Assets/GameRes/Tables/language_tblanguage.json,7DE1EE6F23B65A7C34B9A2488229C533,79,1745073549416
+D:/WorkSpace/GitSpace/ZhiXingYao_New/Client/Assets/Scripts/Config/Tables/config/GlobalConfig.cs,CD885DD74F042E67E52D2FA75A744C,1915,1745672963599
+D:/WorkSpace/GitSpace/ZhiXingYao_New/Client/Assets/Scripts/Config/Tables/config/TbGlobalConfig.cs,2D35771BD43DD33279E67542C1AC9C3,1453,1745672963616
+D:/WorkSpace/GitSpace/ZhiXingYao_New/Client/Assets/Scripts/Config/Tables/item/Item.cs,61E35220209C78F76ABCB4ED0AD487C,2258,1745672963583
+D:/WorkSpace/GitSpace/ZhiXingYao_New/Client/Assets/Scripts/Config/Tables/item/TbItem.cs,F862487A423751A96C23ED8E88C04223,1728,1745672963585
+D:/WorkSpace/GitSpace/ZhiXingYao_New/Client/Assets/Scripts/Config/Tables/language/Language.cs,F534687F7AC1361284482C4EBA877F,1969,1745672963607
+D:/WorkSpace/GitSpace/ZhiXingYao_New/Client/Assets/Scripts/Config/Tables/language/TbLanguage.cs,C298D4F93A918751F2DBACF8B395E464,1842,1745672963617
+D:/WorkSpace/GitSpace/ZhiXingYao_New/Client/Assets/Scripts/Config/Tables/Tables.cs,246F762E4620F5A39D1CEEFE6B3514D3,1593,1745672963616
+D:/WorkSpace/GitSpace/ZhiXingYao_New/Tool/ExecelTool/MiniTemplate/Datas/__beans__.xlsx,2EE624CD9C66E3CCF7B8AE9CCC1739,11343,1745073549841
+D:/WorkSpace/GitSpace/ZhiXingYao_New/Tool/ExecelTool/MiniTemplate/Datas/__enums__.xlsx,8612FEF0E78D5775BD6AB1D55DE420,10425,1745073549841
+D:/WorkSpace/GitSpace/ZhiXingYao_New/Tool/ExecelTool/MiniTemplate/Datas/__tables__.xlsx,979F8823A2DF93B2E46B27E558823FF,11187,1745672955939
+D:/WorkSpace/GitSpace/ZhiXingYao_New/Tool/ExecelTool/MiniTemplate/Datas/GlobalConfig.xlsx,174C8DA654A21C6D3955DA5957EBD5F9,9156,1745073549840
+D:/WorkSpace/GitSpace/ZhiXingYao_New/Tool/ExecelTool/MiniTemplate/Datas/Item.xlsx,B9576205235261FEBA5C5D1A60D1D3,17158,1745672930643
+D:/WorkSpace/GitSpace/ZhiXingYao_New/Tool/ExecelTool/MiniTemplate/Datas/Language.xlsx,66EC13D3526B14DF96E363F37FEF3F7,12208,1745073549840
