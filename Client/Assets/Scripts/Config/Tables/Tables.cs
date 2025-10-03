@@ -13,62 +13,20 @@ namespace cfg
 {
 public partial class Tables
 {
-    public entity.TbFaction TbFaction {get; }
-    public entity.TbHero TbHero {get; }
-    public entity.TbHeroAttr TbHeroAttr {get; }
-    public entity.TbHeroLevel TbHeroLevel {get; }
-    public entity.TbMonster TbMonster {get; }
-    public entity.TbMonsterAttr TbMonsterAttr {get; }
-    public entity.TbMonsterLevel TbMonsterLevel {get; }
     public global.TbGlobalConfig TbGlobalConfig {get; }
-    public level.TbLevel TbLevel {get; }
-    public level.TbLevelWave TbLevelWave {get; }
     public local.TbLanguage TbLanguage {get; }
-    public skill.TbBuff TbBuff {get; }
-    public skill.TbHalo TbHalo {get; }
-    public skill.TbProjectile TbProjectile {get; }
-    public skill.TbSkillActive TbSkillActive {get; }
-    public skill.TbSkillPassive TbSkillPassive {get; }
 
     public Tables(System.Func<string, ByteBuf> loader)
     {
-        TbFaction = new entity.TbFaction(loader("entity_tbfaction"));
-        TbHero = new entity.TbHero(loader("entity_tbhero"));
-        TbHeroAttr = new entity.TbHeroAttr(loader("entity_tbheroattr"));
-        TbHeroLevel = new entity.TbHeroLevel(loader("entity_tbherolevel"));
-        TbMonster = new entity.TbMonster(loader("entity_tbmonster"));
-        TbMonsterAttr = new entity.TbMonsterAttr(loader("entity_tbmonsterattr"));
-        TbMonsterLevel = new entity.TbMonsterLevel(loader("entity_tbmonsterlevel"));
         TbGlobalConfig = new global.TbGlobalConfig(loader("global_tbglobalconfig"));
-        TbLevel = new level.TbLevel(loader("level_tblevel"));
-        TbLevelWave = new level.TbLevelWave(loader("level_tblevelwave"));
         TbLanguage = new local.TbLanguage(loader("local_tblanguage"));
-        TbBuff = new skill.TbBuff(loader("skill_tbbuff"));
-        TbHalo = new skill.TbHalo(loader("skill_tbhalo"));
-        TbProjectile = new skill.TbProjectile(loader("skill_tbprojectile"));
-        TbSkillActive = new skill.TbSkillActive(loader("skill_tbskillactive"));
-        TbSkillPassive = new skill.TbSkillPassive(loader("skill_tbskillpassive"));
         ResolveRef();
     }
     
     private void ResolveRef()
     {
-        TbFaction.ResolveRef(this);
-        TbHero.ResolveRef(this);
-        TbHeroAttr.ResolveRef(this);
-        TbHeroLevel.ResolveRef(this);
-        TbMonster.ResolveRef(this);
-        TbMonsterAttr.ResolveRef(this);
-        TbMonsterLevel.ResolveRef(this);
         TbGlobalConfig.ResolveRef(this);
-        TbLevel.ResolveRef(this);
-        TbLevelWave.ResolveRef(this);
         TbLanguage.ResolveRef(this);
-        TbBuff.ResolveRef(this);
-        TbHalo.ResolveRef(this);
-        TbProjectile.ResolveRef(this);
-        TbSkillActive.ResolveRef(this);
-        TbSkillPassive.ResolveRef(this);
     }
 }
 
