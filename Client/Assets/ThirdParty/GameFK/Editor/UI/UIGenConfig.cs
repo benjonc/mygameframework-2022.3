@@ -5,7 +5,7 @@ namespace MyGameFK.Editor.UI
 
     public class UIGenConfig
     {
-        public string NameSp = "HXGame.UI";
+        public string NameSp = "MYGame.UI";
 
         public string WindowName = "UI_PrefabName";
 

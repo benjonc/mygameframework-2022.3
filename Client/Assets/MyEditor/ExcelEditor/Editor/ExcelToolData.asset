@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de47159622c3498894a1e7af22818be6, type: 3}
+  m_Name: ExcelToolData
+  m_EditorClassIdentifier: 
+  ExportPath: /media/chen/chen-private/WorkSpace/GitSpace/mygameframework-2022.3/Client/Assets/GameRes/Tables
+  CSharpPath: /media/chen/chen-private/WorkSpace/GitSpace/mygameframework-2022.3/Client/Assets/Scripts/Config/Tables
+  LubanToolPath: /media/chen/chen-private/WorkSpace/GitSpace/mygameframework-2022.3/Tools/ExcelTool
+  DataTablesPath: /media/chen/chen-private/WorkSpace/GitSpace/mygameframework-2022.3/DataTables
+  ExcelExportType: 1

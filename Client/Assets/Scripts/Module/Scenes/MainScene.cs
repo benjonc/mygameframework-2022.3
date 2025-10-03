@@ -11,14 +11,14 @@ public class MainScene : BaseScene
     {
         // 加载所有的配置
         // TODO: 暂时关闭
-        TableManager.Ins.LoadAllTables();
+        // TableManager.Ins.LoadAllTables();
 
         // 所有所有的模块数据
         AppManager.Ins.CreateAllModules();
 
         await UniTask.Yield();
 
-        GameFacade.UIMgr.HideWindow<LoadingWindowController>();
+        GameCenter.UIMgr.HideWindow<LoadingWindowController>();
 
         IsLoadDone = true;
     }

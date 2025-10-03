@@ -2,12 +2,12 @@
 
 namespace MyGameFK.Editor
 {
-    public class HXGameFKEditor : EditorWindow
+    public class MYGameFKEditor : EditorWindow
     {
         [MenuItem("GameEditor/HomeEditor")]
         private static void OpenWindow()
         {
-            GetWindow<HXGameFKEditor>().Show();
+            GetWindow<MYGameFKEditor>().Show();
         }
 
 
