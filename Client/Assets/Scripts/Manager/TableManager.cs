@@ -1,4 +1,5 @@
 using System;
+using cfg;
 using Luban;
 using MyGameFK.Core;
 using MyGameFK.Debug;
@@ -14,14 +15,14 @@ namespace Manager
         /// <summary>
         /// 所有的配表
         /// </summary>
-        // public static Tables AllTabs => Ins._allTabs;
+        public static Tables AllTabs => Ins._allTabs;
 
         /// <summary>
         /// 初始化配表
         /// </summary>
         public static void InitTables()
         {
-            // Ins._allTabs = new Tables(Ins.LoadByteBuf);
+            Ins._allTabs = new Tables(Ins.LoadByteBuf);
         }
         
 
@@ -71,6 +72,6 @@ namespace Manager
         {
         }
 
-        // private Tables _allTabs;
+        private Tables _allTabs;
     }
 }

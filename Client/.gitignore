@@ -78,9 +78,11 @@ crashlytics-build.properties
 /[Aa]ssets/[Ss]treamingAssets/aa/*
 HybridCLRData/hybridclr_repo
 HybridCLRData/il2cpp_plus_repo
-Assets/__Test
-Assets/__Art
+/[Aa]ssets/__Test
+/[Aa]ssets/__Art
+
 /[Aa]ssets/[Ss]amples
+/[Aa]ssets/[Ss]amples.meta
 
 /[Aa]ssets/[Pp]lugins/LuaProfiler
 /[Aa]ssets/[Pp]lugins/LuaProfiler.meta
