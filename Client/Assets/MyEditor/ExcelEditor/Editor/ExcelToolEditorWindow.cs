@@ -144,7 +144,7 @@ public class ExcelToolEditorWindow : EditorWindow
         #if UNITY_EDITOR_LINUX
         DoLinuxCommand(command);
         #elif UNITY_EDITOR_64
-        DoCmdCommand(command);
+        DoWindowsCommand(command);
         #endif
     }
     
