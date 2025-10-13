@@ -4,6 +4,7 @@ using GameFK.Event;
 using MyGameFK.Audio;
 using MyGameFK.DB;
 using MyGameFK.Location;
+using MyGameFK.Network;
 using MyGameFK.Res;
 using MyGameFK.Scene;
 using MyGameFK.UI;
@@ -62,6 +63,11 @@ namespace MyGameFK.Core
         /// 多语言管理器
         /// </summary>
         public static ILocationManager LocationMgr { get; private set; } 
+        
+        /// <summary>
+        /// 网络管理器
+        /// </summary>
+        public static INetManager NetMgr { get; private set; }
 
         /// <summary>
         /// 创建所有的模块
@@ -77,6 +83,7 @@ namespace MyGameFK.Core
                 AudioMgr = Kernel.GetModule<AudioManager>();
                 SceneMgr = Kernel.GetModule<SceneManager>();
                 LocationMgr = Kernel.GetModule<LocationManager>();
+                NetMgr = Kernel.GetModule<NetworkManager>();
                 
                 await Kernel.ActiveModules();
 

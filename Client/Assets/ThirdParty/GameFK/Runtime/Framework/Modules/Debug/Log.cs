@@ -53,6 +53,29 @@ namespace MyGameFK.Debug
             UnityEngine.Debug.LogException(exception);
         }
 
+
+        public static void Begin()
+        {
+            _stopwatch ??= Stopwatch.StartNew();
+            _stopwatch.Restart();
+        }
+
+        public static void End(string info = "")
+        {
+            if (_stopwatch == null)
+            {
+                // TODO:
+                return;
+            }
+            
+            _stopwatch.Stop();
+
+            var newInfo = $"执行时间: {_stopwatch.ElapsedTicks} ticks | {_stopwatch.ElapsedMilliseconds} ms | {_stopwatch.Elapsed.TotalSeconds:F6}秒 \n {info}";
+            UnityEngine.Debug.Log(newInfo);
+        }
+
+        private static Stopwatch _stopwatch;
+
         private const string INFOPREFIX = "<b><color=cyan>[日志.Info]</color></b> ";
         private const string ERROPREFIX = "<b><color=red>[日志.Error]</color></b> ";
         private const string WARNINGPREFIX = "<b><color=yellow>[日志.Warning]</color></b> ";

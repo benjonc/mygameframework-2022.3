@@ -27,6 +27,7 @@ namespace MyGameFK.Audio
         {
             await UniTask.Yield();
             if (!CheckDependence<ResManager>()) return;
+            if (!CheckDependence<EventManager>()) return;
 
             OnActive();
         }
