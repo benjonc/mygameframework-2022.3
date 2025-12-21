@@ -181,7 +181,7 @@ namespace MyGameFK.Network
         private const int HEAD_MSG_SIZE = 2;
     }
 
-    public static class TcpClientEventDefine
+    public static class TcpClientEventDefine 
     {
         public const string NetMsgEvent = "Net_TCP_Event";
     }

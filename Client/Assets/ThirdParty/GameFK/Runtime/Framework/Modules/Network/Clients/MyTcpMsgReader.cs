@@ -8,7 +8,7 @@ namespace MyGameFK.Network
         {
             if (BitConverter.IsLittleEndian)
             {
-                Array.Reverse(buffer, offset, 4);
+                Array.Reverse(buffer, offset, 1);
             }
             return 0;
         }
